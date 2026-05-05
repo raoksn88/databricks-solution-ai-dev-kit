@@ -482,7 +482,7 @@ threadpoolctl==3.6.0
     # via scikit-learn
 tqdm==4.67.3
     # via sqlfluff
-typer==0.24.1
+typer==0.25.1
     # via
     #   fastapi-cli
     #   fastapi-cloud-cli
