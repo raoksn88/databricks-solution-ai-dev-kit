@@ -289,7 +289,7 @@ packaging==26.0
     #   mlflow-tracing
     #   pytest
     #   skops
-pandas==2.3.0
+pandas==3.0.2
     # via
     #   databricks-builder-app
     #   mlflow
